@@ -87,4 +87,4 @@ Use only with systems, networks, and telemetry that you own or are explicitly au
 ## Author
 
 **Dev Bhargav**  
-[GitHub](https://github.com/majordevbhargav) · [LinkedIn](https://www.linkedin.com/in/devbhargav100)
+[GitHub](https://github.com/devbhargav10) · [LinkedIn](https://www.linkedin.com/in/devbhargav100)
